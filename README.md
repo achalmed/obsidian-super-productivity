@@ -1,4 +1,8 @@
-# Exportar a Super Productivity
+---
+tipo: readme
+estado: activo
+---
+# obsidian-super-productivity/ — Exportar a Super Productivity, el complemento que pasa las tareas del vault a su sintaxis corta
 
 Complemento de Obsidian que convierte las tareas del vault en líneas de la **sintaxis corta** de
 [Super Productivity](https://super-productivity.com), listas para pegar en su barra «Add task» (una línea, una tarea).
