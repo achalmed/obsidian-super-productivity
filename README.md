@@ -10,6 +10,10 @@ Obsidian piensa (capturar, clarificar, decidir) y Super Productivity ejecuta (un
 registro). No hace falta Dataview.
 
 ````markdown
+![Las órdenes del complemento: las órdenes en la paleta: enviar o copiar las tareas de la nota abierta o las activas de todo el vault, en la sintaxis corta de Super Productivity](docs/capturas/ordenes.png)
+
+Todas las capturas del proyecto, en [docs/capturas.md](docs/capturas.md).
+
 ## Exportar a Super Productivity
 
 ```super-productivity
